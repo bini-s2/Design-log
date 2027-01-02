@@ -36,6 +36,7 @@ BX / Web / UI·UX / Framer / AI-assisted Design
 ## Recent Activity
 
 <!-- LOG_INDEX_START -->
+- `01-02` [2027-01-02 — Framer 포트폴리오 타이포그래피와 반응형 레이아웃 정리](./logs/2027/01/2027-01-02.md)
 - `12-30` [2026-12-30 Work Log](./logs/2026/12/2026-12-30.md)
 - `12-29` [2026-12-29 — WORK 상세페이지 통합과 반응형 이미지·간격 정리](./logs/2026/12/2026-12-29.md)
 - `12-26` [2026-12-26 — 이케아 앱 리디자인 상세페이지 및 WORK CMS 정합성 개선](./logs/2026/12/2026-12-26.md)
@@ -53,7 +54,7 @@ BX / Web / UI·UX / Framer / AI-assisted Design
 - `12-05` [2026-12-05 — UX 리서치 학습과 실무형 교안 재구성](./logs/2026/12/2026-12-05.md)
 <!-- LOG_INDEX_END -->
 
-→ [Browse Logs](./logs/2026/)
+→ [Browse Logs](./logs/)
 
 ---
 
